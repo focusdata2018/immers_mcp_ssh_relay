@@ -1,0 +1,12 @@
+# Version: 1.0.0
+# Created: 2026-12-21 10:13:48 MSK
+# Modified: 2026-12-21 10:13:48 MSK
+.env
+.env.*
+!.env.example
+mcp-agent.json
+*.pem
+token
+jobs/
+__pycache__/
+*.pyc
